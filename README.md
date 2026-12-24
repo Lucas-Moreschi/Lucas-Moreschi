@@ -1,20 +1,41 @@
-# About Me:
-Hi! I’m a Computer Science student and IT Technician, balancing technical infrastructure with a passion for Full Stack development. Currently, I’m deepening my expertise in modern technologies like **Java**, **C#**, **JavaScript**, **React**, **Node.js**, **Next.js**, **SQL**, and **Docker**. My focus is on building robust, end-to-end solutions through continuous learning and modern software architecture.
+# Oi, eu sou o Lucas 👋
 
-<details>
-  <summary><b>🇧🇷 Leia em Português / Read in Portuguese</b></summary>
-  <br />
+Desenvolvedor full stack com foco em back-end, de São Paulo. Estudo Ciência da Computação na UNINOVE, com formatura prevista para o fim de 2027.
 
-  Olá! Sou estudante de Ciência da Computação e Técnico de TI, equilibrando a infraestrutura técnica com a paixão pelo desenvolvimento Full Stack. Atualmente, estou aprofundando meus conhecimentos em tecnologias como **Java**, **C#**, **JavaScript**, **React**, **Node.js**, **Next.js**, **SQL** e **Docker**. Meu foco é construir soluções robustas de ponta a ponta através de aprendizado contínuo e arquitetura de software moderna.
+## Trabalho atual
 
-</details>
+**Estagiário de programação na Câmara Municipal de São Paulo**, desde agosto de 2026.
 
+- **Sistema interno de um gabinete:** sou o principal desenvolvedor. Ele substituiu controles feitos em planilhas e hoje faz parte da rotina da equipe, com atendimento, demandas de moradores, agenda e projetos de lei.
+- **Login único:** sou o principal desenvolvedor da conta que dá acesso aos sistemas.
+- **Portal de vagas de emprego:** sou o principal desenvolvedor.
+- **Aplicativo para iOS e Android:** participo do desenvolvimento, em uma equipe de três pessoas.
+- **API e infraestrutura na AWS:** contribuo com o back-end em Python e com a infraestrutura em Terraform.
 
-## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lucasmoreschi__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lucas-moreschi-guerra-686a84334) 
+O código desses projetos é privado.
 
-# Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=flat&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=flat&logo=jest&logoColor=white)
+## Projetos
 
+### ♟️ [Xadrez](https://github.com/Lucas-Moreschi/xadrez)
+Plataforma para aprender, treinar, jogar e analisar xadrez, com lições, bots de vários níveis e análise com Stockfish.
+**[Acessar o site](https://supersitemonstro.com.br)** · TypeScript, Node.js, Cloudflare Workers
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🍽️ [TAVO](https://github.com/Lucas-Moreschi/tavo)
+Sistema de gestão para restaurantes que liga salão, cozinha, bar, estoque e caixa. Projeto acadêmico em grupo, com desenvolvimento feito por mim.
+**[Acessar o site](https://tavo-three.vercel.app)** · Next.js, React, TypeScript, PostgreSQL, Docker
+
+### 🤝 [MentorFlow](https://github.com/Lucas-Moreschi/mentorflow)
+Plataforma que usa IA para aproximar estudantes e mentores, com chat em tempo real. Projeto em grupo, com desenvolvimento feito por mim.
+Next.js, TypeScript, PostgreSQL, Prisma, Socket.io, Google Gemini
+
+## Tecnologias
+
+- **Back-end:** Node.js, Python, MySQL, PostgreSQL
+- **Front-end e apps:** TypeScript, React, Next.js, React Native
+- **Infraestrutura e testes:** AWS, Docker, Git, Jest
+- **Já trabalhei com:** Java, C#, PHP
+
+## Contato
+
+Para falar de projetos e oportunidades:
+[LinkedIn](https://linkedin.com/in/lucas-moreschi-guerra-686a84334) · [E-mail](mailto:lucasmreschi@gmail.com) · [Instagram](https://instagram.com/lucasmoreschi__)
