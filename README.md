@@ -2,6 +2,8 @@
 
 Desenvolvedor full stack com foco em back-end, de São Paulo. Estudo Ciência da Computação na UNINOVE, com formatura prevista para o fim de 2027.
 
+<img src="https://raw.githubusercontent.com/Lucas-Moreschi/Lucas-Moreschi/output/cavalo.svg" width="100%" alt="Um cavalo de xadrez animado captura, em lances válidos, os dias em que tive commits no último ano">
+
 ## Trabalho atual
 
 **Estagiário de programação na Câmara Municipal de São Paulo**, desde agosto de 2026.
@@ -16,15 +18,15 @@ O código desses projetos é privado.
 
 ## Projetos
 
-### ♟️ [Xadrez](https://github.com/Lucas-Moreschi/xadrez)
+### [Xadrez](https://github.com/Lucas-Moreschi/xadrez)
 Plataforma para aprender, treinar, jogar e analisar xadrez, com lições, bots de vários níveis e análise com Stockfish.
 **[Acessar o site](https://supersitemonstro.com.br)** · TypeScript, Node.js, Cloudflare Workers
 
-### 🍽️ [TAVO](https://github.com/Lucas-Moreschi/tavo)
+### [TAVO](https://github.com/Lucas-Moreschi/tavo)
 Sistema de gestão para restaurantes que liga salão, cozinha, bar, estoque e caixa. Projeto acadêmico em grupo, com desenvolvimento feito por mim.
 **[Acessar o site](https://tavo-three.vercel.app)** · Next.js, React, TypeScript, PostgreSQL, Docker
 
-### 🤝 [MentorFlow](https://github.com/Lucas-Moreschi/mentorflow)
+### [MentorFlow](https://github.com/Lucas-Moreschi/mentorflow)
 Plataforma que usa IA para aproximar estudantes e mentores, com chat em tempo real. Projeto em grupo, com desenvolvimento feito por mim.
 Next.js, TypeScript, PostgreSQL, Prisma, Socket.io, Google Gemini
 
