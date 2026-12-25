@@ -7,11 +7,10 @@ const [usuario = 'Lucas-Moreschi', saida = 'cavalo.svg'] = process.argv.slice(2)
 
 const SEMANAS = 26;
 const CASA = 22; // tamanho de cada casa, em pixels
-const TOPO = 24; // espaço para os nomes dos meses
+const TOPO = 12; // espaço para o cavalo pular na primeira linha
 const LANCE = 0.48; // segundos por lance
 const NIVEIS = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE'];
 const VERDES = ['', '#157A3C', '#22A34E', '#35D068', '#9BF7B4'];
-const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 const SALTOS = [[1, 2], [2, 1], [2, -1], [1, -2], [-1, -2], [-2, -1], [-2, 1], [-1, 2]];
 const PEAO = 'M-8 10H8C8 5 4 4 3 -1H5V-3H3A5 5 0 1 0 -3 -3H-5V-1H-3C-4 4 -8 5 -8 10Z';
 const CAVALO = 'M12 38H35C35 25 34 13 22 9L20 4L16 10C11 13 9 19 6 24C5 27 8 30 11 28L17 24C19 24 21 23 22 21C22 28 13 29 12 38Z';
@@ -21,7 +20,7 @@ async function buscarSemanas() {
     method: 'POST',
     headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      query: 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{date weekday contributionLevel}}}}}}',
+      query: 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{weekday contributionLevel}}}}}}',
       variables: { u: usuario },
     }),
   });
@@ -81,8 +80,6 @@ const repete = `dur="${duracao}s" repeatCount="indefinite"`;
 const x = (casa) => Math.floor(casa / 7) * CASA + CASA / 2;
 const y = (casa) => TOPO + (casa % 7) * CASA + CASA / 2;
 
-const texto = (tx, ty, t, ancora = 'start') =>
-  `<text x="${tx}" y="${ty}" text-anchor="${ancora}" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">${t}</text>`;
 const quadrado = (cx, cy, cor) => `<rect x="${cx - 9.5}" y="${cy - 9.5}" width="19" height="19" rx="4" ${cor}/>`;
 const desenharDia = (cx, cy, n, animacao = '') => quadrado(cx, cy, 'fill="#8b949e" fill-opacity=".16"') + (n
   ? `<g>${quadrado(cx, cy, `fill="${VERDES[n]}"`)}<path transform="translate(${cx} ${cy}) scale(.8)" d="${PEAO}" fill="#fff" stroke="#0B3D20" stroke-width="1.6" stroke-linejoin="round"/>${animacao}</g>`
@@ -90,17 +87,6 @@ const desenharDia = (cx, cy, n, animacao = '') => quadrado(cx, cy, 'fill="#8b949
 const sumir = (casa) => captura.has(casa)
   ? `<animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;${Math.max(tempo(captura.get(casa)), 0.0001)}" ${repete}/>`
   : '';
-
-function desenharMeses() {
-  const mes = semanas.map((s) => Number(s.contributionDays[0].date.slice(5, 7)) - 1);
-  return mes.map((m, s) => (m !== mes[s - 1] && mes[s + 1] === m && mes[s + 2] === m ? texto(s * CASA + 2, 14, MESES[m]) : '')).join('');
-}
-
-function desenharLegenda(largura, altura) {
-  const ly = altura - 11, lx = largura - 34 - 5 * CASA;
-  return texto(lx - 4, ly + 4, 'Menos', 'end') + texto(largura - 2, ly + 4, 'Mais', 'end')
-    + NIVEIS.map((_, n) => desenharDia(lx + CASA / 2 + n * CASA, ly, n)).join('');
-}
 
 function desenharCavalo() {
   const posicoes = [], tempos = [];
@@ -117,9 +103,9 @@ function desenharCavalo() {
     + `<g transform="scale(.8) translate(-21 -25)"><path d="${CAVALO}" fill="#fff" stroke="#0F2438" stroke-width="2.6" stroke-linejoin="round"/><circle cx="17" cy="15.5" r="1.7" fill="#0F2438"/></g></g></g>`;
 }
 
-const largura = SEMANAS * CASA, altura = TOPO + 7 * CASA + 26;
+const largura = SEMANAS * CASA, altura = TOPO + 7 * CASA;
 const dias = [...nivel].map(([casa, n]) => desenharDia(x(casa), y(casa), n, sumir(casa))).join('');
-writeFileSync(saida, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${largura} ${altura}" width="${largura}" height="${altura}" role="img" aria-label="Gráfico de commits dos últimos seis meses, com um cavalo de xadrez capturando os peões">${desenharMeses()}${dias}${desenharLegenda(largura, altura)}${desenharCavalo()}</svg>\n`);
+writeFileSync(saida, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${largura} ${altura}" width="${largura}" height="${altura}" role="img" aria-label="Gráfico de commits dos últimos seis meses, com um cavalo de xadrez capturando os peões">${dias}${desenharCavalo()}</svg>\n`);
 
 const validos = rota.every((casa, i) => !i || vizinhas(rota[i - 1]).includes(casa));
 if (!validos || captura.size !== total) throw new Error('O cavalo fez um lance inválido ou deixou peões para trás');
