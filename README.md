@@ -2,7 +2,7 @@
 
 Desenvolvedor full stack com foco em back-end, de São Paulo. Estudo Ciência da Computação na UNINOVE, com formatura prevista para o fim de 2027.
 
-<img src="https://raw.githubusercontent.com/Lucas-Moreschi/Lucas-Moreschi/output/cavalo.svg" width="100%" alt="Um cavalo de xadrez animado captura, em lances válidos, os dias em que tive commits no último ano">
+<img src="https://raw.githubusercontent.com/Lucas-Moreschi/Lucas-Moreschi/output/cavalo.svg?v=2" width="100%" alt="Meu gráfico de commits dos últimos seis meses, com um cavalo de xadrez capturando os peões em lances válidos">
 
 ## Trabalho atual
 
